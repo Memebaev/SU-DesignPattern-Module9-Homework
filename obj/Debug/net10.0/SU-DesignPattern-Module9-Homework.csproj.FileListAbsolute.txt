@@ -1,0 +1,14 @@
+D:\SU-DesignPattern-Module9-Homework\bin\Debug\net10.0\SU-DesignPattern-Module9-Homework.exe
+D:\SU-DesignPattern-Module9-Homework\bin\Debug\net10.0\SU-DesignPattern-Module9-Homework.deps.json
+D:\SU-DesignPattern-Module9-Homework\bin\Debug\net10.0\SU-DesignPattern-Module9-Homework.runtimeconfig.json
+D:\SU-DesignPattern-Module9-Homework\bin\Debug\net10.0\SU-DesignPattern-Module9-Homework.dll
+D:\SU-DesignPattern-Module9-Homework\bin\Debug\net10.0\SU-DesignPattern-Module9-Homework.pdb
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.GeneratedMSBuildEditorConfig.editorconfig
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.AssemblyInfoInputs.cache
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.AssemblyInfo.cs
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.csproj.CoreCompileInputs.cache
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.dll
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\refint\SU-DesignPattern-Module9-Homework.dll
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.pdb
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\SU-DesignPattern-Module9-Homework.genruntimeconfig.cache
+D:\SU-DesignPattern-Module9-Homework\obj\Debug\net10.0\ref\SU-DesignPattern-Module9-Homework.dll
